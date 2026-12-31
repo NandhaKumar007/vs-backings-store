@@ -1,0 +1,14 @@
+/dist
+/tmp
+/out-tsc
+/node_modules
+/.angular
+npm-debug.log
+yarn-error.log
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea
+.DS_Store
